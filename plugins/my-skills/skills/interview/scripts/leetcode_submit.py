@@ -178,6 +178,29 @@ def poll_result(site, sid, cookies, timeout, interval):
         time.sleep(interval)
 
 
+def final_status(site, slug, sid, cookies, retries=5, interval=2):
+    """从提交列表 GraphQL 拿最终状态（check 端点抓不到异步的"限制检查"终态）。
+
+    背景：正确性判定（check 端点）通过后，判题机还会做 Restrictions 检查
+    （如题目声明的 O(log n) 复杂度红线），不通过会把状态改为 Restrictions Failed。
+    """
+    payload = {
+        "query": "query submissionList($offset: Int!, $limit: Int!, $questionSlug: String!) { "
+                 "submissionList(offset: $offset, limit: $limit, questionSlug: $questionSlug) { "
+                 "submissions { id statusDisplay } } }",
+        "variables": {"offset": 0, "limit": 10, "questionSlug": slug},
+        "operationName": "submissionList",
+    }
+    for _ in range(retries):
+        data = request(site["graphql"], payload, base_headers(site, cookies))
+        subs = ((data.get("data") or {}).get("submissionList") or {}).get("submissions") or []
+        for s in subs:
+            if str(s.get("id")) == str(sid):
+                return s.get("statusDisplay", "")
+        time.sleep(interval)
+    return ""
+
+
 def truncate(text, limit=1500):
     if text is None:
         return ""
@@ -242,7 +265,17 @@ def main():
         sid = submit_code(site, args.slug, question_id, args.lang, code, cookies)
         print("submission_id=%s，等待判题..." % sid)
         result = poll_result(site, sid, cookies, args.timeout, args.poll_interval)
-        return print_result(result)
+        rc = print_result(result)
+        if rc == 0:  # 正确性通过后，必须向提交列表复核终态（限制检查异步执行）
+            final = final_status(site, args.slug, sid, cookies)
+            if final and final != "Accepted":
+                print("[!!] 终态复核=%s（check 端点的 Accepted 不是最终结果）" % final)
+                return 1
+            if final == "Accepted":
+                print("[OK] 终态复核=Accepted")
+            else:
+                print("[WARN] 终态复核未能取回，请人工确认 https://leetcode.cn/submissions/detail/%s/" % sid)
+        return rc
     except SubmitError as e:
         print("[ERROR] %s" % e, file=sys.stderr)
         return 2
