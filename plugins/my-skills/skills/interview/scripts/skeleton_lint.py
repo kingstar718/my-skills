@@ -40,6 +40,99 @@ LCS_SIGNATURES = {
     "198": r"rob\s*\(\s*int\s*\[\]\s*\w+\s*\)",
     "213": r"rob\s*\(\s*int\s*\[\]\s*\w+\s*\)",
     "337": r"rob\s*\(\s*TreeNode\s+\w+\s*\)",
+    "1049": r"lastStoneWeightII\s*\(\s*int\s*\[\]\s*\w+\s*\)",
+    "139": r"wordBreak\s*\(\s*String\s+\w+\s*,\s*List\s*<\s*String\s*>\s*\w+\s*\)",
+    "123": r"maxProfit\s*\(\s*int\s*\[\]\s*\w+\s*\)",
+    "188": r"maxProfit\s*\(\s*int\s+\w+\s*,\s*int\s*\[\]\s*\w+\s*\)",
+    "300": r"lengthOfLIS\s*\(\s*int\s*\[\]\s*\w+\s*\)",
+    "718": r"findLength\s*\(\s*int\s*\[\]\s*\w+\s*,\s*int\s*\[\]\s*\w+\s*\)",
+    "1143": r"longestCommonSubsequence\s*\(\s*String\s+\w+\s*,\s*String\s+\w+\s*\)",
+    "392": r"isSubsequence\s*\(\s*String\s+\w+\s*,\s*String\s+\w+\s*\)",
+    "72": r"minDistance\s*\(\s*String\s+\w+\s*,\s*String\s+\w+\s*\)",
+    "647": r"countSubstrings\s*\(\s*String\s+\w+\s*\)",
+    "516": r"longestPalindromeSubseq\s*\(\s*String\s+\w+\s*\)",
+    "210": r"findOrder\s*\(\s*int\s+\w+\s*,\s*int\s*\[\]\s*\[\]\s*\w+\s*\)",
+    "547": r"findCircleNum\s*\(\s*int\s*\[\]\s*\[\]\s*\w+\s*\)",
+    "92": r"reverseBetween\s*\(\s*ListNode\s+\w+\s*,\s*int\s+\w+\s*,\s*int\s+\w+\s*\)",
+    "23": r"mergeKLists\s*\(\s*ListNode\s*\[\s*\]\s*\w+\s*\)",
+    "124": r"maxPathSum\s*\(\s*TreeNode\s+\w+\s*\)",
+    "143": r"reorderList\s*\(\s*ListNode\s+\w+\s*\)",
+    "103": r"zigzagLevelOrder\s*\(\s*TreeNode\s+\w+\s*\)",
+    "88": r"merge\s*\(\s*int\s*\[\]\s*\w+\s*,\s*int\s+\w+\s*,\s*int\s*\[\]\s*\w+\s*,\s*int\s+\w+\s*\)",
+    "415": r"addStrings\s*\(\s*String\s+\w+\s*,\s*String\s+\w+\s*\)",
+    "82": r"deleteDuplicates\s*\(\s*ListNode\s+\w+\s*\)",
+    "165": r"compareVersion\s*\(\s*String\s+\w+\s*,\s*String\s+\w+\s*\)",
+    "32": r"longestValidParentheses\s*\(\s*String\s+\w+\s*\)",
+    "93": r"restoreIpAddresses\s*\(\s*String\s+\w+\s*\)",
+    "129": r"sumNumbers\s*\(\s*TreeNode\s+\w+\s*\)",
+    "295": r"MedianFinder\s+\w+\s*=\s*new\s+MedianFinder",
+    "50": r"myPow\s*\(\s*double\s+\w+\s*,\s*int\s+\w+\s*\)",
+    "136": r"singleNumber\s*\(\s*int\s*\[\]\s*\w+\s*\)",
+    "162": r"findPeakElement\s*\(\s*int\s*\[\]\s*\w+\s*\)",
+    "69": r"mySqrt\s*\(\s*int\s+\w+\s*\)",
+    "120": r"minimumTotal\s*\(\s*List\s*<\s*List\s*<\s*Integer\s*>\s*>\s+\w+\s*\)",
+    "739": r"dailyTemperatures\s*\(\s*int\s*\[\]\s*\w+\s*\)",
+    "496": r"nextGreaterElement\s*\(\s*int\s*\[\]\s*\w+\s*,\s*int\s*\[\]\s*\w+\s*\)",
+    "42": r"trap\s*\(\s*int\s*\[\]\s*\w+\s*\)",
+    "200": r"numIslands\s*\(\s*char\s*\[\]\s*\[\]\s*\w+\s*\)",
+    "695": r"maxAreaOfIsland\s*\(\s*int\s*\[\]\s*\[\]\s*\w+\s*\)",
+    "130": r"solve\s*\(\s*char\s*\[\]\s*\[\]\s*\w+\s*\)",
+    "207": r"canFinish\s*\(\s*int\s+\w+\s*,\s*int\s*\[\]\s*\[\]\s*\w+\s*\)",
+    "210": r"findOrder\s*\(\s*int\s+\w+\s*,\s*int\s*\[\]\s*\[\]\s*\w+\s*\)",
+    "547": r"findCircleNum\s*\(\s*int\s*\[\]\s*\[\]\s*\w+\s*\)",
+    "49": r"groupAnagrams\s*\(\s*String\s*\[\]\s*\w+\s*\)",
+    "128": r"longestConsecutive\s*\(\s*int\s*\[\]\s*\w+\s*\)",
+    "189": r"rotate\s*\(\s*int\s*\[\]\s*\w+\s*,\s*int\s+\w+\s*\)",
+    "238": r"productExceptSelf\s*\(\s*int\s*\[\]\s*\w+\s*\)",
+    "136": r"singleNumber\s*\(\s*int\s*\[\]\s*\w+\s*\)",
+    "169": r"majorityElement\s*\(\s*int\s*\[\]\s*\w+\s*\)",
+    "75": r"sortColors\s*\(\s*int\s*\[\]\s*\w+\s*\)",
+    "31": r"nextPermutation\s*\(\s*int\s*\[\]\s*\w+\s*\)",
+    "56": r"merge\s*\(\s*int\s*\[\]\s*\[\]\s*\w+\s*\)",
+    "560": r"subarraySum\s*\(\s*int\s*\[\]\s*\w+\s*,\s*int\s+\w+\s*\)",
+    "438": r"findAnagrams\s*\(\s*String\s+\w+\s*,\s*String\s+\w+\s*\)",
+    "567": r"checkInclusion\s*\(\s*String\s+\w+\s*,\s*String\s+\w+\s*\)",
+    "76": r"minWindow\s*\(\s*String\s+\w+\s*,\s*String\s+\w+\s*\)",
+    "3": r"lengthOfLongestSubstring\s*\(\s*String\s+\w+\s*\)",
+    "283": r"moveZeroes\s*\(\s*int\s*\[\]\s*\w+\s*\)",
+    "11": r"maxArea\s*\(\s*int\s*\[\]\s*\w+\s*\)",
+    "15": r"threeSum\s*\(\s*int\s*\[\]\s*\w+\s*\)",
+    "73": r"setZeroes\s*\(\s*int\s*\[\]\s*\[\]\s*\w+\s*\)",
+    "54": r"spiralOrder\s*\(\s*int\s*\[\]\s*\[\]\s*\w+\s*\)",
+    "48": r"rotate\s*\(\s*int\s*\[\]\s*\[\]\s*\w+\s*\)",
+    "240": r"searchMatrix\s*\(\s*int\s*\[\]\s*\[\]\s*\w+\s*,\s*int\s+\w+\s*\)",
+    "35": r"searchInsert\s*\(\s*int\s*\[\]\s*\w+\s*,\s*int\s+\w+\s*\)",
+    "74": r"searchMatrix\s*\(\s*int\s*\[\]\s*\[\]\s*\w+\s*,\s*int\s+\w+\s*\)",
+    "34": r"searchRange\s*\(\s*int\s*\[\]\s*\w+\s*,\s*int\s+\w+\s*\)",
+    "153": r"findMin\s*\(\s*int\s*\[\]\s*\w+\s*\)",
+    "33": r"search\s*\(\s*int\s*\[\]\s*\w+\s*,\s*int\s+\w+\s*\)",
+    "234": r"isPalindrome\s*\(\s*ListNode\s+\w+\s*\)",
+    "141": r"hasCycle\s*\(\s*ListNode\s+\w+\s*\)",
+    "21": r"mergeTwoLists\s*\(\s*ListNode\s+\w+\s*,\s*ListNode\s+\w+\s*\)",
+    "2": r"addTwoNumbers\s*\(\s*ListNode\s+\w+\s*,\s*ListNode\s+\w+\s*\)",
+    "138": r"copyRandomList\s*\(\s*Node\s+\w+\s*\)",
+    "148": r"sortList\s*\(\s*ListNode\s+\w+\s*\)",
+    "146": r"LRUCache\s*\(",
+    "155": r"MinStack\s*\(",
+    "394": r"decodeString\s*\(\s*String\s+\w+\s*\)",
+    "215": r"findKthLargest\s*\(\s*int\s*\[\]\s*\w+\s*,\s*int\s+\w+\s*\)",
+    "94": r"inorderTraversal\s*\(\s*TreeNode\s+\w+\s*\)",
+    "543": r"diameterOfBinaryTree\s*\(\s*TreeNode\s+\w+\s*\)",
+    "230": r"kthSmallest\s*\(\s*TreeNode\s+\w+\s*,\s*int\s+\w+\s*\)",
+    "199": r"rightSideView\s*\(\s*TreeNode\s+\w+\s*\)",
+    "114": r"flatten\s*\(\s*TreeNode\s+\w+\s*\)",
+    "437": r"pathSum\s*\(\s*TreeNode\s+\w+\s*,\s*long\s+\w+\s*\)",
+    "994": r"orangesRotting\s*\(\s*int\s*\[\]\s*\[\]\s*\w+\s*\)",
+    "208": r"new Trie\s*\(\s*\)|\bTrie\s+\w+\s*=\s*new\s+Trie",
+    "22": r"generateParenthesis\s*\(\s*int\s+\w+\s*\)",
+    "79": r"exist\s*\(\s*char\s*\[\]\s*\[\]\s*\w+\s*,\s*String\s+\w+\s*\)",
+    "152": r"maxProduct\s*\(\s*int\s*\[\]\s*\w+\s*\)",
+    "64": r"minPathSum\s*\(\s*int\s*\[\]\s*\[\]\s*\w+\s*\)",
+    "5": r"longestPalindrome\s*\(\s*String\s+\w+\s*\)",
+    "25": r"reverseKGroup\s*\(\s*ListNode\s+\w+\s*,\s*int\s+\w+\s*\)",
+    "4": r"findMedianSortedArrays\s*\(\s*int\s*\[\]\s*\w+\s*,\s*int\s*\[\]\s*\w+\s*\)",
+    "287": r"findDuplicate\s*\(\s*int\s*\[\]\s*\w+\s*\)",
+    "516": r"longestPalindromeSubseq\s*\(\s*String\s+\w+\s*\)",
     "121": r"maxProfit\s*\(\s*int\s*\[\]\s*\w+\s*\)",
     "1137": r"tribonacci\s*\(\s*int\s+\w+\s*\)",
 }
@@ -82,7 +175,8 @@ def checks(code, fname, path):
     for sec, tag in [("\\u25a0 \\u9898\\u76ee\\u63cf\\u8ff0", "\\u9898\\u76ee\\u63cf\\u8ff0"), ("■ 规则", "规则")]:
         pass
     add("题目描述" in code, "javadoc 含 题目描述 小节", "")
-    add(("约束" in code) or ("1 ≤" in code) or ("1 <=" in code), "题面含约束/规模", "")
+    add(("约束" in code) or re.search(r"[01] ≤", code) is not None or re.search(r"[01] <=", code) is not None,
+        "题面含约束/规模", "")
     add("示例" in code, "题面含示例小节", "")
     # 引用式开头禁用
     ref_style = re.search(r"(与|同)\s*(198|213|70|62|\d{2,3})\s*(唯一区别|那道|这题|题面相同)", code)
@@ -96,11 +190,20 @@ def checks(code, fname, path):
 
     # 5 harness 结构
     n_cases = len(re.findall(r"\brun\s*\(\s*solver\b", code))
-    add(n_cases >= 6, f"用例数 ≥ 6（实测 {n_cases}）", "")
+    n_script_steps = len(re.findall(r'"(?:insert|search|startsWith)\s', code))  # 操作序列型（146/155/208）
+    n_steps = len(re.findall(r"\bstep\s*\(", code))                            # 流式步进型（295）
+    add(n_cases >= 6 or n_script_steps >= 6 or len(re.findall(r"\brun\s*\(", code)) >= 6 or n_steps >= 6,
+        f"用例数 ≥ 6（实测 run={n_cases} 步={n_script_steps} 流={n_steps}）", "")
     has_ref = bool(re.search(r"brute\s*Force|dfsRef|dfs\w*\(", code))
-    add(bool(re.search(r"\nbruteForce\s*\(", code)) or (has_ref and "参考" in code),
+    add(bool(re.search(r"\nbruteForce\s*\(", code)) or (has_ref and "参考" in code)
+        or "RefBrute" in code,   # 操作序列型参考类（208）
         "独立暴力/记忆化参考实现存在", "")
-    add(("参考=" in code) and ("实得=" in code), "输出格式含 参考=/实得=", "")
+    _is_inplace = "void flatten" in code or "void reverseList" in code  # 原地改指针题无"实得"值
+    _is_script = "RefBrute" in code   # 操作序列型：逐步对账输出（步数+一致性）
+    _is_multi_ans = "len=%d" in code  # 多答案题（5）：按长度对账，输出含 len=%d
+    _is_two_entry = "归并=%s" in code  # 双入口对账（4）：归并+割线三列输出
+    add(("参考=" in code) and ("实得=" in code or _is_inplace or _is_script or _is_multi_ans or _is_two_entry),
+        "输出格式含 参考=/实得=", "")
 
     # 6 树/链表静态内部类（凡涉及树或链表）
     tree_or_list = ("TreeNode" in code) or ("ListNode" in code)
